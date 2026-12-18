@@ -27,6 +27,13 @@ A gothic co-op shooter for **1 to 10 pilots**, played free in the browser with n
 
 ▶ **[Play it now](https://abyssal-reach.abyssal-reach.workers.dev)**
 
+## ✦ Beyond the game
+
+- 🎧 **Music:** I score my own games, and the soundtrack carries half the mood.
+- 🎌 **Anime:** a big influence on how I think about worlds, pacing and style.
+- 🤖 **AI:** I build with AI tools every day and like pushing what they can do.
+- 🛡️ **Cybersecurity:** I like finding how things break, and building so they don't.
+
 ## ✦ How I work
 
 I like small, finished things over big, half-done ones: ship it, playtest it, fix what made players quit.
