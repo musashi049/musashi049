@@ -1,7 +1,5 @@
-<h1 align="center">Mohamed Shafiq</h1>
-
 <p align="center">
-  <b>Game developer · Web builder · Making things that run in a browser tab</b>
+  <img src="banner.svg" alt="Mohamed Shafiq — game developer and web builder" width="100%">
 </p>
 
 <p align="center">
