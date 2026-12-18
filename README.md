@@ -1,0 +1,38 @@
+<h1 align="center">Mohamed Shafiq</h1>
+
+<p align="center">
+  <b>Game developer · Web builder · Making things that run in a browser tab</b>
+</p>
+
+<p align="center">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-ece5d3?style=for-the-badge&logo=javascript&logoColor=black">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-ece5d3?style=for-the-badge&logo=nodedotjs&logoColor=black">
+  <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare%20Workers-ece5d3?style=for-the-badge&logo=cloudflare&logoColor=black">
+  <img alt="WebSockets" src="https://img.shields.io/badge/WebSockets-ece5d3?style=for-the-badge">
+</p>
+
+---
+
+## ✦ About me
+
+I build games and web apps that need nothing but a link. I care about the details players feel: fair difficulty, readable combat, original music and a look of its own.
+
+## ✦ What I'm working on
+
+### [Abyssal Reach](https://github.com/musashi049/abyssal-reach)
+A gothic co-op shooter for **1 to 10 pilots**, played free in the browser with no install and no account.
+
+- Ten different vessels, so no two pilots fly the same way
+- Real-time multiplayer on Cloudflare Workers, with a Node + WebSocket backup server
+- Original recorded soundtrack, wardens, a campaign and several difficulties
+- Balance tuned through repeated playtest passes, with an automated test suite
+
+▶ **[Play it now](https://abyssal-reach.abyssal-reach.workers.dev)**
+
+## ✦ How I work
+
+I like small, finished things over big, half-done ones: ship it, playtest it, fix what made players quit.
+
+## ✦ Let's talk
+
+Open an issue on [Abyssal Reach](https://github.com/musashi049/abyssal-reach/issues) with feedback or bugs. I read them all.
